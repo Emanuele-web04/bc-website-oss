@@ -60,7 +60,7 @@ export default function QRModal({ isOpen, onClose, url }: QRModalProps) {
         {/* Close button */}
         <button
           onClick={onClose}
-          className="absolute top-4 right-4 p-2 hover:bg-neutral-100 rounded-full transition-colors"
+          className="absolute text-black top-4 right-4 p-2 hover:bg-neutral-100 rounded-full transition-colors"
           aria-label="Close modal"
         >
           <IoClose className="w-5 h-5" />
@@ -68,7 +68,7 @@ export default function QRModal({ isOpen, onClose, url }: QRModalProps) {
 
         {/* Content */}
         <div className="text-center">
-          <h3 className="text-xl font-bold ">Scan QR Code</h3>
+          <h3 className="text-xl text-black font-bold ">Scan QR Code</h3>
           <p className="text-neutral-600 mb-6">
             Scan this QR code to visit my website
           </p>
